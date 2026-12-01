@@ -8,4 +8,4 @@ python C:\SideBar\sidebar.py
 
 
 conda activate sidebar
-pythonw C:\SideBar\sidebar.py
+pythonw C:\SideBar\sidebar.py 
